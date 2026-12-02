@@ -46,6 +46,7 @@ Conexões entre sistemas **ERP e marketplaces** através de APIs REST.
 | Repositório | Descrição |
 |---|---|
 | [projetos_em_python](https://github.com/jamersonmss/projetos_em_python) | Projetos e notebooks de estudo em Python |
+| [atualizacao_entre_sistemas](https://github.com/jamersonmss/atualizacao_entre_sistemas.git) | Automação em Python para cruzar planilhas de produtos entre dois ERPs |
 
 > Em breve: automações de download, upload e integração com ERPs
 
